@@ -29,8 +29,8 @@ Change Gaussian kernel sizes and threshold values to observe differences in dete
 
 ### PROGRAM
 ```
-Developed By : Krishna Prasad S
-Register No. : 212223230108
+Developed By : Pradeep Kumar G
+Register No. : 212223230150
 ```
 ```py
 import cv2
